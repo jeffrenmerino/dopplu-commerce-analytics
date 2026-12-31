@@ -18,6 +18,15 @@ B minus A was **+0.40 percentage points**. The 95% Newcombe interval spans **−
 
 ![Power BI executive overview of simulated Dopplu orders](powerbi/executive-overview.jpg)
 
+<details>
+<summary>Product Analytics and Experimentation</summary>
+
+![Visitor funnel and repeat purchase cohorts](powerbi/product-analytics.jpg)
+
+![Checkout conversion comparison and confidence interval](powerbi/experimentation.jpg)
+
+</details>
+
 ## Sales and repeat purchases
 
 Across 60 simulated orders, customers purchased 66 figures for $7,194, averaging $119.90 per order. Classic 10 cm contributed $4,356 and Plus 12 cm contributed $2,838. November is partial through November 12, 2026.
