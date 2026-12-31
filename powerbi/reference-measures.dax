@@ -1,0 +1,31 @@
+Pedidos = DISTINCTCOUNT(purchases[order_id])
+
+Figuras = SUM(purchases[quantity])
+
+Ingresos USD = SUMX(purchases, purchases[quantity] * purchases[unit_price])
+
+Ticket medio USD = DIVIDE([Ingresos USD], [Pedidos])
+
+Visitas = DISTINCTCOUNT(funnel[user_id])
+
+Vistas previas = SUM(funnel[previewed])
+
+Inicios de pago = SUM(funnel[checked_out])
+
+Compradores = SUM(funnel[paid])
+
+Tasa de vista = DIVIDE([Vistas previas], [Visitas])
+
+Tasa de checkout = DIVIDE([Inicios de pago], [Vistas previas])
+
+Tasa de cierre = DIVIDE([Compradores], [Inicios de pago])
+
+Conversion = DIVIDE([Compradores], [Visitas])
+
+Conversion A = CALCULATE([Conversion], funnel[variant] = "A")
+
+Conversion B = CALCULATE([Conversion], funnel[variant] = "B")
+
+Brecha pp = 100 * ([Conversion B] - [Conversion A])
+
+Recompra M1 = IF(HASONEVALUE(cohorts[cohort_month]), DIVIDE(SUM(cohorts[repeat_buyers_m1]), SUM(cohorts[buyers])))

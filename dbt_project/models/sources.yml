@@ -1,0 +1,28 @@
+version: 2
+sources:
+  - name: lab
+    schema: dopplu_lab_raw
+    tables:
+      - name: orders
+        description: "Pedidos simulados de Rize. Una fila por pedido en este archivo."
+      - name: order_link
+        description: "Relación ficticia entre pedidos y usuarios."
+      - name: visits
+        description: "Primera visita por usuario y minutos hasta cada etapa. Toda la actividad es sintética."
+models:
+  - name: purchases
+    description: "Pedidos con valor y secuencia por comprador sintético."
+    columns:
+      - name: order_id
+        data_tests: [unique, not_null]
+      - name: user_id
+        data_tests: [not_null]
+  - name: funnel
+    description: "Una primera visita por usuario. Cada paso exige los anteriores, en orden."
+    columns:
+      - name: user_id
+        data_tests: [unique, not_null]
+  - name: cohorts
+    description: "Recompra en el mes calendario siguiente al de la primera compra. Sin ventanas incompletas."
+  - name: ab_summary
+    description: "Conversión durante la primera visita por variante simulada."

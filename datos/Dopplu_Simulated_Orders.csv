@@ -1,0 +1,61 @@
+order_id,order_date,product_type,customer_segment,state,quantity,unit_price
+SIM-0001,2026-09-01,Classic 10 cm,Graduation Gift,Kentucky,2,99
+SIM-0045,2026-09-04,Classic 10 cm,Team Gift,Florida,2,99
+SIM-0044,2026-09-05,Plus 12 cm,Team Gift,New York,1,129
+SIM-0043,2026-09-06,Classic 10 cm,Graduation Gift,Texas,1,99
+SIM-0016,2026-09-08,Classic 10 cm,Graduation Gift,California,1,99
+SIM-0015,2026-09-09,Classic 10 cm,Student Athlete,Kentucky,1,99
+SIM-0014,2026-09-10,Plus 12 cm,Personal Gift,California,1,129
+SIM-0060,2026-09-11,Classic 10 cm,Team Gift,New York,1,99
+SIM-0059,2026-09-12,Plus 12 cm,Graduation Gift,Texas,1,129
+SIM-0032,2026-09-14,Plus 12 cm,Graduation Gift,California,1,129
+SIM-0031,2026-09-15,Classic 10 cm,Student Athlete,Florida,1,99
+SIM-0030,2026-09-16,Classic 10 cm,Personal Gift,California,1,99
+SIM-0004,2026-09-17,Classic 10 cm,Student Athlete,Florida,1,99
+SIM-0003,2026-09-18,Classic 10 cm,Personal Gift,New York,1,99
+SIM-0002,2026-09-19,Plus 12 cm,Team Gift,Texas,1,129
+SIM-0048,2026-09-20,Classic 10 cm,Graduation Gift,California,1,99
+SIM-0047,2026-09-21,Plus 12 cm,Student Athlete,Florida,1,129
+SIM-0046,2026-09-22,Classic 10 cm,Personal Gift,New York,1,99
+SIM-0020,2026-09-23,Plus 12 cm,Student Athlete,Florida,1,129
+SIM-0019,2026-09-24,Classic 10 cm,Personal Gift,New York,1,99
+SIM-0018,2026-09-25,Classic 10 cm,Team Gift,Texas,1,99
+SIM-0017,2026-09-26,Plus 12 cm,Graduation Gift,Kentucky,1,129
+SIM-0035,2026-09-30,Plus 12 cm,Personal Gift,New York,1,129
+SIM-0034,2026-10-01,Classic 10 cm,Team Gift,Texas,2,99
+SIM-0033,2026-10-02,Classic 10 cm,Graduation Gift,Kentucky,1,99
+SIM-0007,2026-10-03,Classic 10 cm,Team Gift,California,1,99
+SIM-0006,2026-10-04,Classic 10 cm,Graduation Gift,Florida,1,99
+SIM-0005,2026-10-05,Plus 12 cm,Student Athlete,California,1,129
+SIM-0051,2026-10-06,Classic 10 cm,Personal Gift,Kentucky,1,99
+SIM-0050,2026-10-07,Plus 12 cm,Team Gift,Texas,1,129
+SIM-0049,2026-10-08,Classic 10 cm,Graduation Gift,Kentucky,1,99
+SIM-0023,2026-10-09,Plus 12 cm,Team Gift,California,2,129
+SIM-0022,2026-10-10,Classic 10 cm,Graduation Gift,Florida,1,99
+SIM-0021,2026-10-11,Classic 10 cm,Student Athlete,New York,1,99
+SIM-0039,2026-10-15,Classic 10 cm,Team Gift,California,1,99
+SIM-0038,2026-10-16,Plus 12 cm,Graduation Gift,Florida,1,129
+SIM-0037,2026-10-17,Classic 10 cm,Student Athlete,New York,1,99
+SIM-0036,2026-10-18,Classic 10 cm,Student Athlete,Texas,1,99
+SIM-0010,2026-10-19,Classic 10 cm,Student Athlete,New York,1,99
+SIM-0009,2026-10-20,Classic 10 cm,Personal Gift,Texas,1,99
+SIM-0008,2026-10-21,Plus 12 cm,Personal Gift,Kentucky,1,129
+SIM-0054,2026-10-22,Classic 10 cm,Graduation Gift,Florida,1,99
+SIM-0053,2026-10-23,Plus 12 cm,Student Athlete,New York,1,129
+SIM-0052,2026-10-24,Classic 10 cm,Student Athlete,Texas,1,99
+SIM-0026,2026-10-25,Plus 12 cm,Student Athlete,Kentucky,1,129
+SIM-0025,2026-10-26,Classic 10 cm,Personal Gift,Texas,1,99
+SIM-0024,2026-10-27,Classic 10 cm,Personal Gift,Kentucky,1,99
+SIM-0042,2026-10-31,Classic 10 cm,Student Athlete,Kentucky,1,99
+SIM-0041,2026-11-01,Plus 12 cm,Personal Gift,California,1,129
+SIM-0040,2026-11-02,Classic 10 cm,Personal Gift,Kentucky,1,99
+SIM-0013,2026-11-04,Classic 10 cm,Team Gift,Florida,1,99
+SIM-0012,2026-11-05,Classic 10 cm,Team Gift,New York,2,99
+SIM-0011,2026-11-06,Plus 12 cm,Graduation Gift,Texas,1,129
+SIM-0058,2026-11-06,Classic 10 cm,Student Athlete,Kentucky,1,99
+SIM-0057,2026-11-07,Classic 10 cm,Personal Gift,California,1,99
+SIM-0056,2026-11-08,Plus 12 cm,Personal Gift,Florida,2,129
+SIM-0055,2026-11-09,Classic 10 cm,Team Gift,California,1,99
+SIM-0029,2026-11-10,Plus 12 cm,Team Gift,Florida,1,129
+SIM-0028,2026-11-11,Classic 10 cm,Team Gift,New York,1,99
+SIM-0027,2026-11-12,Classic 10 cm,Graduation Gift,Texas,1,99
