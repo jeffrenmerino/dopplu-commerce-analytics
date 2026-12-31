@@ -14,6 +14,10 @@
 
 B minus A was **+0.40 percentage points**. The 95% Newcombe interval spans **−2.37 to +3.18 points** (two-sided pooled proportions test, p = 0.772). The simulation fixes outcomes before assigning variant labels. This is a demonstration of decision analysis using synthetic data.
 
+## Dashboard preview
+
+![Power BI executive overview of simulated Dopplu orders](powerbi/executive-overview.jpg)
+
 ## Sales and repeat purchases
 
 Across 60 simulated orders, customers purchased 66 figures for $7,194, averaging $119.90 per order. Classic 10 cm contributed $4,356 and Plus 12 cm contributed $2,838. November is partial through November 12, 2026.
